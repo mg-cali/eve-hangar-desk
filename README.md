@@ -1,4 +1,4 @@
-# MG's Eve Online Tool
+# EVE Hangar Desk
 
 Local hangar command desk for [EVE Online](https://www.eveonline.com/). It runs on your computer at [http://localhost:17421](http://localhost:17421) and talks to CCP's EVE SSO and ESI from that address.
 
