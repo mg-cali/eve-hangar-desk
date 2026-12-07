@@ -1,0 +1,107 @@
+@import "@fontsource/ibm-plex-sans/400.css";
+@import "@fontsource/ibm-plex-sans/500.css";
+@import "@fontsource/ibm-plex-sans/600.css";
+@import "@fontsource/ibm-plex-sans/700.css";
+@import "@fontsource/ibm-plex-mono/400.css";
+@import "@fontsource/ibm-plex-mono/500.css";
+@import "@fontsource/ibm-plex-mono/600.css";
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", "SF Mono", ui-monospace, Menlo, Consolas, monospace;
+
+  --color-background: #08090c;
+  --color-foreground: #e8eaef;
+  --color-card: #12151c;
+  --color-card-foreground: #e8eaef;
+  --color-popover: #161a22;
+  --color-popover-foreground: #e8eaef;
+  --color-primary: #d7dde6;
+  --color-primary-foreground: #08090c;
+  --color-secondary: #1a1f29;
+  --color-secondary-foreground: #e8eaef;
+  --color-muted: #161a22;
+  --color-muted-foreground: #8b919c;
+  --color-accent: #8fb4d4;
+  --color-accent-foreground: #08090c;
+  --color-destructive: #c45c5c;
+  --color-destructive-foreground: #f4e8e8;
+  --color-border: #262b36;
+  --color-input: #262b36;
+  --color-ring: #8fb4d4;
+  --color-sidebar: #0c0e13;
+  --color-hull: #8fb4d4;
+  --color-void: #08090c;
+  --color-sec-high: #6aae8a;
+  --color-sec-low: #c4a35a;
+  --color-sec-null: #c45c5c;
+
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius: 12px;
+}
+
+@layer base {
+  html {
+    color-scheme: dark;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  * {
+    border-color: var(--color-border);
+  }
+
+  html,
+  body,
+  #app {
+    min-height: 100%;
+    background: var(--color-background);
+    color: var(--color-foreground);
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-image:
+      radial-gradient(1200px 600px at 12% -10%, color-mix(in oklab, var(--color-accent) 8%, transparent), transparent 55%),
+      linear-gradient(180deg, #0a0c10 0%, var(--color-background) 42%);
+  }
+
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  h1, h2, h3 {
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+}
+
+@keyframes hangar-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes hangar-pulse {
+  0%, 100% { opacity: 0.45; }
+  50% { opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

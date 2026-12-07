@@ -1,0 +1,33 @@
+node_modules
+.vercel
+.tanstack
+.grok
+.env
+.env.*
+!.env.example
+dist
+.output
+*.log
+/screenshots
+attachments
+artifacts
+AGENTS.md
+AGENTS.project.md
+.DS_Store
+*.local
+pglite-debug.log
+token.key
+# Local hangar desk: ESI tokens, refresh tokens, assets, type/location cache.
+# Never commit. Defaults live outside the checkout; these names catch a copy.
+data/
+.mgs-eve-online-tool/
+MGs Eve Tool/
+*.sqlite
+*.sqlite3
+*.pglite
+esi-cache/
+.esi-cache/
+*refresh-token*
+*access-token*
+*token*.json
+*cache*.json

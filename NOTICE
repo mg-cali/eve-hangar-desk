@@ -1,0 +1,47 @@
+MG's Eve Online Tool
+Copyright (c) 2026 Moshe Goldstein
+
+The MIT License in LICENSE applies to the original application source in this
+repository. It does not apply to the items below. See README for the fan-made
+disclaimer and how the EVE developer license fits a public copy.
+
+1. CCP Game Data — src/lib/eve/sde/recipes.json
+
+   5,028 blueprint recipes used by the industry desk: activity
+   (manufacturing, reaction, or planetary), blueprint type id, output
+   quantity, job time, and material type ids. This file is derived from EVE
+   Online static data. CCP hf. owns that data. It is in the tree so the
+   industry desk can expand a recipe without downloading the static data
+   export at runtime. Use of this file follows the EVE Developer License
+   Agreement (https://developers.eveonline.com/license-agreement), not MIT.
+
+2. CCP marks
+
+   © 2014 CCP hf. All rights reserved. "EVE", "EVE Online", "CCP", and all
+   related logos and images are trademarks or registered trademarks of CCP hf.
+
+   The EVE Developer License Agreement is the current text at
+   https://developers.eveonline.com/license-agreement (the same text is linked
+   from https://developers.eveonline.com/docs/resources/license/). It is
+   accepted by each person who registers an application. It is
+   non-transferable. Cloning this repository does not grant it.
+
+   That agreement's purpose is a non-commercial application that enhances
+   EVE Online, with the narrow exceptions in its section 4.4. MIT allows
+   commercial use of the code this repository owns. Those grants are not the
+   same. Connecting this code to ESI or EVE SSO is also subject to CCP's
+   agreement.
+
+3. public/og.jpg
+
+   A generated 1200×630 share card (JPEG, Lavc). It is not a file supplied by
+   CCP. The picture contains the words "EVE ONLINE" and a spaceship scene.
+   The trademark is CCP's. This repository does not license that trademark.
+   public/favicon.svg is an original geometric mark (hexagon and star). It is
+   not the EVE logo.
+
+4. https://images.evetech.net
+
+   Type icons, type renders, character portraits, and corporation logos are
+   requested from CCP's image server at runtime (src/lib/eve/constants.ts).
+   Those images are not stored in this repository. They remain CCP's.
